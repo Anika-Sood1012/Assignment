@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anika Sood | Resume</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background-color: #f8f6f2;
+            color: #2c2c2c;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #3E2723;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            margin: 10px 0 0;
+            font-weight: 300;
+            color: #D4AF37;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #D4AF37;
+            padding: 15px;
+            position: sticky; 
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            margin: 0 20px;
+            text-decoration: none;
+            color: #3E2723;
+            font-weight: 700;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        main {
+            padding: 20px 0 50px;
+        }
+
+        section {
+            padding: 40px;
+            margin: 30px auto;
+            width: 90%;
+            max-width: 900px;
+            background: #FFF8E1;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            border-bottom: 2px solid #D4AF37;
+            display: inline-block;
+            padding-bottom: 5px;
+            margin-bottom: 25px;
+            color: #3E2723;
+        }
+
+        /* About Section Layout */
+        .about-container {
+            display: flex;
+            align-items: flex-start;
+            gap: 40px;
+            text-align: left;
+        }
+
+        .profile-side {
+            flex: 0 0 220px;
+        }
+
+        .profile-side img {
+            width: 100%;
+            aspect-ratio: 3 / 4; /* Portrait Mode */
+            border-radius: 8px;
+            object-fit: cover;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .profile-side img:hover {
+            transform: scale(1.02);
+        }
+
+        .info-side {
+            flex: 1;
+        }
+
+        .info-side p {
+            margin-top: 0;
+            font-size: 1rem;
+        }
+
+        /* Skills Styles */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            text-align: left;
+        }
+
+        .skill p {
+            margin: 0 0 8px 0;
+            font-weight: 500;
+        }
+
+        .bar {
+            width: 100%;
+            height: 10px;
+            background: #e0e0e0;
+            border-radius: 5px;
+            overflow: hidden;
+        }
+
+        .fill {
+            height: 100%;
+            background: #D4AF37;
+            width: 0;
+            animation: fillAnim 1.5s ease-out forwards;
+        }
+
+        .fill1 { width: 90%; }
+        .fill2 { width: 85%; }
+        .fill3 { width: 80%; }
+        .fill4 { width: 75%; }
+
+        @keyframes fillAnim {
+            from { width: 0; }
+        }
+
+        /* Education Styles */
+        .education-list {
+            text-align: left;
+        }
+
+        .edu-item {
+            position: relative;
+            padding-left: 20px;
+            margin-bottom: 25px;
+            border-left: 3px solid #D4AF37;
+        }
+
+        .edu-item strong {
+            display: block;
+            font-size: 1.1rem;
+            color: #3E2723;
+        }
+
+        .edu-item span {
+            color: #795548;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background-color: #3E2723;
+            color: white;
+            font-size: 0.9rem;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .about-container {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            .profile-side {
+                flex: 0 0 auto;
+                width: 200px;
+            }
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Anika Sood</h1>
+        <p>BBA DBE Student | IIM Bangalore</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+    </nav>
+
+    <main>
+        <!-- About Section with Image on Left -->
+        <section id="about">
+            <div class="about-container">
+                <div class="profile-side">
+                    <img src="Anika.png" alt="Anika Sood Portrait">
+                </div>
+                <div class="info-side">
+                    <h2>About Me</h2>
+                    <p>I am a BBA student at IIM Bangalore specializing in Digital Business and Entrepreneurship. I thrive at the intersection of business strategy and technology. Beyond my academic focus on economics and management, I actively engage in software development, building interactive web applications and Python-based projects.</p>
+                    <p>I enjoy bringing creative ideas to life—whether that means drafting a business plan or writing clean, efficient code for a new game. I am a strong communicator who values teamwork and is always eager to tackle complex algorithmic challenges to deliver practical solutions.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+            <h2 style="display: block; text-align: center;">Skills</h2>
+            <div class="skills-grid">
+                <div class="skill">
+                    <p>Communication</p>
+                    <div class="bar"><div class="fill fill1"></div></div>
+                </div>
+                <div class="skill">
+                    <p>Teamwork</p>
+                    <div class="bar"><div class="fill fill2"></div></div>
+                </div>
+                <div class="skill">
+                    <p>Presentation Skills</p>
+                    <div class="bar"><div class="fill fill3"></div></div>
+                </div>
+                <div class="skill">
+                    <p>Creativity</p>
+                    <div class="bar"><div class="fill fill4"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education">
+            <h2 style="display: block; text-align: center;">Education</h2>
+            <div class="education-list">
+                <div class="edu-item">
+                    <strong>BBA in Digital Business & Entrepreneurship (DBE)</strong>
+                    <span>Indian Institute of Management (IIM) Bangalore | Currently Pursuing</span>
+                </div>
+                
+                <div class="edu-item">
+                    <strong>12th Grade (Commerce with Mathematics)</strong>
+                    <span>Kendriya Vidyalaya, Mysore | CBSE</span>
+                </div>
+                
+                <div class="edu-item">
+                    <strong>10th Grade</strong>
+                    <span>Hillwoods School</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Anika Sood | BBA DBE Student @ IIMB</p>
+    </footer>
+
+</body>
+</html>
